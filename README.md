@@ -153,3 +153,4 @@ On macOS or Linux, use .venv/bin/python instead. Tests include property-based se
 - **A schema cannot generate records** — review its constraints for conflicting bounds or unsupported schema features.
 
 JSON exports preserve Unicode. PDF output uses a standard Latin font and substitutes unsupported characters.
+"# EdgeGenAI" 
